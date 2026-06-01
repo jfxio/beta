@@ -1,0 +1,78 @@
+2026.05.31 18:33:55 INFO  Started: Metals version 1.6.7 in folders '/Users/jf/Projects/Bridge/beta' for client Visual Studio Code 1.122.1.[0m
+2026.05.31 18:33:55 INFO  Memory monitor started[0m
+2026.05.31 18:33:55 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.05.31 18:33:57 INFO  Running List(/Users/jf/Library/Application Support/Coursier/bin/scala-cli, setup-ide, /Users/jf/Projects/Bridge/beta)[0m
+2026.05.31 18:33:57 INFO  Attempting to connect to the build server...[0m
+2026.05.31 18:33:57 INFO  Running BSP server List(/Users/jf/Library/Application Support/Coursier/bin/.scala-cli.aux, bsp, --json-options, /Users/jf/Projects/Bridge/beta/.scala-build/ide-options-v2.json, --json-launcher-options, /Users/jf/Projects/Bridge/beta/.scala-build/ide-launcher-options.json, --envs-file, /Users/jf/Projects/Bridge/beta/.scala-build/ide-envs.json, /Users/jf/Projects/Bridge/beta)[0m
+2026.05.31 18:33:57 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /Users/jf/Projects/Bridge/beta/.metals/bsp.trace.json or /Users/jf/Library/Caches/org.scalameta.metals/bsp.trace.json[0m
+2026.05.31 18:33:58 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-sbt-bridge/3.8.3/scala3-sbt-bridge-3.8.3.pom[0m
+2026.05.31 18:33:58 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-sbt-bridge/3.8.3/scala3-sbt-bridge-3.8.3.pom[0m
+2026.05.31 18:33:58 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-repl_3/3.8.3/scala3-repl_3-3.8.3.pom[0m
+2026.05.31 18:33:58 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-repl_3/3.8.3/scala3-repl_3-3.8.3.pom[0m
+2026.05.31 18:33:58 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/virtuslab/using_directives/1.1.4/using_directives-1.1.4.pom[0m
+2026.05.31 18:33:58 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.pom[0m
+2026.05.31 18:33:58 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.pom[0m
+2026.05.31 18:33:58 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.pom[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/virtuslab/using_directives/1.1.4/using_directives-1.1.4.pom[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/virtuslab/using_directives/1.1.4/using_directives-1.1.4.pom.sha1[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/virtuslab/using_directives/1.1.4/using_directives-1.1.4.pom.sha1[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.pom[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.pom.sha1[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.pom[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.pom.sha1[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.pom[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.pom.sha1[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.pom.sha1[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.pom.sha1[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.pom.sha1[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-native/3.29.0/jline-native-3.29.0.pom[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-native/3.29.0/jline-native-3.29.0.pom[0m
+2026.05.31 18:33:59 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-native/3.29.0/jline-native-3.29.0.pom.sha1[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-native/3.29.0/jline-native-3.29.0.pom.sha1[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-sbt-bridge/3.8.3/scala3-sbt-bridge-3.8.3.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-repl_3/3.8.3/scala3-repl_3-3.8.3.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/virtuslab/using_directives/1.1.4/using_directives-1.1.4.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-native/3.29.0/jline-native-3.29.0.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-sbt-bridge/3.8.3/scala3-sbt-bridge-3.8.3.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-sbt-bridge/3.8.3/scala3-sbt-bridge-3.8.3.jar.sha1[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/virtuslab/using_directives/1.1.4/using_directives-1.1.4.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.jar.sha1[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-sbt-bridge/3.8.3/scala3-sbt-bridge-3.8.3.jar.sha1[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/virtuslab/using_directives/1.1.4/using_directives-1.1.4.jar.sha1[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal-jni/3.29.0/jline-terminal-jni-3.29.0.jar.sha1[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-repl_3/3.8.3/scala3-repl_3-3.8.3.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-repl_3/3.8.3/scala3-repl_3-3.8.3.jar.sha1[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.jar[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.jar.sha1[0m
+2026.05.31 18:34:00 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/virtuslab/using_directives/1.1.4/using_directives-1.1.4.jar.sha1[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.jar[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.jar.sha1[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/scala-lang/scala3-repl_3/3.8.3/scala3-repl_3-3.8.3.jar.sha1[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-native/3.29.0/jline-native-3.29.0.jar[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloading https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-native/3.29.0/jline-native-3.29.0.jar.sha1[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-terminal/3.29.0/jline-terminal-3.29.0.jar.sha1[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-reader/3.29.0/jline-reader-3.29.0.jar.sha1[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloaded https://repo.scala-lang.org/artifactory/maven-nightlies/org/jline/jline-native/3.29.0/jline-native-3.29.0.jar.sha1[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala-library/3.8.3/scala-library-3.8.3-sources.jar[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloading https://repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.8.3/scala3-library_3-3.8.3-sources.jar[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala3-library_3/3.8.3/scala3-library_3-3.8.3-sources.jar[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloaded https://repo1.maven.org/maven2/org/scala-lang/scala-library/3.8.3/scala-library-3.8.3-sources.jar[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloading https://repo1.maven.org/maven2/com/sourcegraph/semanticdb-javac/0.10.0/semanticdb-javac-0.10.0.pom[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloaded https://repo1.maven.org/maven2/com/sourcegraph/semanticdb-javac/0.10.0/semanticdb-javac-0.10.0.pom[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloading https://repo1.maven.org/maven2/com/sourcegraph/semanticdb-javac/0.10.0/semanticdb-javac-0.10.0.jar[0m
+2026.05.31 18:34:01 INFO  BSP server: Downloaded https://repo1.maven.org/maven2/com/sourcegraph/semanticdb-javac/0.10.0/semanticdb-javac-0.10.0.jar[0m
+2026.05.31 18:34:02 INFO  time: Connected to build server in 4.82s[0m
+2026.05.31 18:34:02 INFO  Connected to Build server: scala-cli v1.14.0[0m
+2026.05.31 18:34:02 INFO  compiling beta_82c5ab163e (1 scala source)[0m
+2026.05.31 18:34:02 INFO  time: compiled beta_82c5ab163e in 0.86s[0m
+2026.05.31 18:34:05 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.05.31 18:34:05 INFO  time: indexed workspace in 3.5s[0m
+2026.05.31 18:35:28 INFO  Shutting down server[0m
+2026.05.31 18:35:28 INFO  Memory monitor stopped[0m
+2026.05.31 18:35:28 INFO  shutting down Metals[0m
+2026.05.31 18:35:28 INFO  Shut down connection with build server.[0m
+2026.05.31 18:35:28 INFO  Exiting server[0m

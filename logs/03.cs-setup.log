@@ -1,0 +1,17 @@
+Checking if a JVM is installed
+Found a JVM installed under /Users/jf/Library/Caches/Coursier/arc/https/github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.3%252B9/OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.3_9.tar.gz/jdk-25.0.3+9/Contents/Home.
+
+Checking if ~/Library/Application Support/Coursier/bin is in PATH
+
+Checking if the standard Scala applications are installed
+[10000D[10000D[2K [#         ]   Downloaded 1 XML files
+[1A[10000D[2K[1B[1A  Found ammonite
+  Found cs
+  Found coursier
+  Found scala
+  Found scalac
+  Found scala-cli
+  Found sbt
+  Found sbtn
+  Found scalafmt
+

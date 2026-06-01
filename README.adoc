@@ -1,0 +1,15 @@
+= Scala setup
+
+A couple scripts and logs from trying setup _Scala_ and _metals_ (the Scala plugin for _VSCode_)
+
+Notes
+
+* Don't `scala-cli` build/run a specific file, instead always compile a directory so that `.bsp` 
+and `.scala-build` directories aren't created in the file's directory. `scala-cli .` in the project
+directory will share those directories with _metals_. 
+
+* If there are multiple main classes, you can run a specific one with `&#x2011;&#x2011;main-class` or choose 
+one interactively with `&#x2011;&#x2011;interactive`. 
+
+* Compiler options and project dependencies should be specified in `project.scala` (another reason
+`scala-cli .` should always be used).

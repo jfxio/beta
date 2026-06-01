@@ -1,0 +1,6 @@
+Downloading https://github.com/coursier/jvm-index/raw/master/index.json
+Downloaded https://github.com/coursier/jvm-index/raw/master/index.json
+Downloading https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.3%2B9/OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.3_9.tar.gz
+Downloaded https://github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.3%2B9/OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.3_9.tar.gz
+Checking if ~/.profile, ~/.zprofile need(s) updating.
+Some shell configuration files were updated. It is recommended to close this terminal once the setup command is done, and open a new one for the changes to be taken into account.
