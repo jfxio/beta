@@ -1,0 +1,46 @@
+Not actually posted because at the 11th hour it all suddenly worked.
+
+Well, 2 years and 32 minor releases (since 1.4.1) later and this is still a bug, on MacOS as least, but hope springs eternal.
+
+With only JDK and scala jars; and with coursier and it's cache and application support files deleted,  one can compile and run a scala  program with nothing new downloaded. (as expected and using the expected JVM since there are no others:
+
+```console
+% ../beta/bin/coursier-info.sh
+Coursier Cache
+/Users/jf/Library/Caches/Coursier
+└── v1
+
+2 directories, 0 files
+% export | grep J
+JAVA_HOME=/Users/jf/Projects/Bridge/gamma/local-jdk/jdk-25.0.3+9/Contents/Home
+JDK_HOME=/Users/jf/Projects/Bridge/gamma/local-jdk/jdk-25.0.3+9/Contents/Home
+% which javac java scalac scala
+/Users/jf/Projects/Bridge/gamma/local-jdk/jdk-25.0.3+9/Contents/Home/bin/javac
+/Users/jf/Projects/Bridge/gamma/local-jdk/jdk-25.0.3+9/Contents/Home/bin/java
+/Users/jf/Projects/Bridge/gamma/local-jdk/scala3-3.8.4-aarch64-apple-darwin/bin/scalac
+/Users/jf/Projects/Bridge/gamma/local-jdk/scala3-3.8.4-aarch64-apple-darwin/bin/scala
+% tree .
+.
+├── Hello.scala
+└── stry
+
+2 directories, 1 file
+% scalac Hello.scala
+% tree .
+.
+├── Hello.scala
+└── stry
+    ├── Hello.class
+    ├── Hello.tasty
+    ├── Hello$.class
+    ├── main.class
+    └── main.tasty
+
+2 directories, 6 files
+% java -cp .:../gamma/local-jdk/scala3-3.8.4-aarch64-apple-darwin/maven2/org/scala-lang/scala-library/3.8.4/scala-library-3.8.4.jar stry.Hello
+Hi!
+% ../beta/bin/coursier-info.sh
+Coursier Cache
+/Users/jf/Library/Caches/Coursier
+└── v1
+```

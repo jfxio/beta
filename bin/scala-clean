@@ -1,0 +1,3 @@
+#!/bin/bash
+
+rm -rf `find . -path "*/.bsp" -or -path "*/.scala-build" -or -path "*/.metals"`'

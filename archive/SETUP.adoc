@@ -1,0 +1,10 @@
+= Setup
+
+Notes on setting up the evironment
+
+. Ensusre _Coursier_ is available
+
+. `mkdir $project && cd $project && git init`
+
+. Assuming _Mill_ eventually, create directory structure +
+`mkdir -p $mod/src $mod/test $mod/resources $mod/test $mod/test/src $mod/test/resources`

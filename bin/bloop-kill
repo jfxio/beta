@@ -1,0 +1,7 @@
+#!/bin/bash
+
+BSP=`ps ux | grep bloop/daemon | grep -v grep | head -n 1 | cut -w -f 2` 
+if [ ! -z ${BSP} ]; then 
+    echo Killing ${BSP}
+    kill ${BSP}; 
+fi

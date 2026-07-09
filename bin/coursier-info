@@ -1,0 +1,15 @@
+#!/bin/bash
+
+echo "Coursier Cache"
+tree -L 5 ~/Library/Caches/Coursier
+
+echo -e "--------------------\nScalaCli Cache"
+tree ~/Library/Caches/ScalaCli
+
+echo -e "--------------------\nBloop Cache"
+tree -L 5 ~/Library/Caches/bloop
+
+echo -e "--------------------\nMetals Cache"
+tree -L 3 ~/Library/Caches/org.scalameta.metals
+
+# Also: ~/Application Support/Code/User/globalStorage/scalameta.metals/bloop-instances

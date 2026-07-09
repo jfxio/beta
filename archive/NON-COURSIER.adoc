@@ -1,0 +1,7 @@
+= Scala Setup w/o Coursier
+
+== Java
+
+. Download Temurin from https://adoptium.net/[Adoptium] 
+
+** Package installs into Library/Java/JavaVirtualMachines/temurin-25.jdk

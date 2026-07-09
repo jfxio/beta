@@ -1,0 +1,42 @@
+2026.05.31 15:17:12 INFO  Started: Metals version 1.6.7+21-7150cac2-SNAPSHOT in folders '/Users/jf/Projects/Bridge/alpha' for client Visual Studio Code 1.121.0.[0m
+2026.05.31 15:17:12 INFO  Memory monitor started[0m
+2026.05.31 15:17:12 WARN  Using H2 2.4.240 which is newer than the version Flyway has been verified with. The latest verified version of H2 is 2.3.232.[0m
+2026.05.31 15:17:14 INFO  Running List(/Users/jf/Library/Application Support/Coursier/bin/scala-cli, setup-ide, /Users/jf/Projects/Bridge/alpha)[0m
+2026.05.31 15:17:15 INFO  Attempting to connect to the build server...[0m
+2026.05.31 15:17:15 INFO  Running BSP server List(/Users/jf/Library/Application Support/Coursier/bin/.scala-cli.aux, bsp, --json-options, /Users/jf/Projects/Bridge/alpha/.scala-build/ide-options-v2.json, --json-launcher-options, /Users/jf/Projects/Bridge/alpha/.scala-build/ide-launcher-options.json, --envs-file, /Users/jf/Projects/Bridge/alpha/.scala-build/ide-envs.json, /Users/jf/Projects/Bridge/alpha)[0m
+2026.05.31 15:17:14 INFO  tracing is disabled for protocol BSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /Users/jf/Projects/Bridge/alpha/.metals/bsp.trace.json or /Users/jf/Library/Caches/org.scalameta.metals/bsp.trace.json[0m
+2026.05.31 15:17:15 INFO  BSP server: Exception in thread "subprocess-shutdown-hook-monitor" java.io.IOException: Cannot run program "/Users/jf/Library/Caches/Coursier/arc/https/github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.2%252B10/OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.2_10.tar.gz/jdk-25.0.2+10/Contents/Home/bin/java" (in directory "/Users/jf/Projects/Bridge/alpha"): error=2, No such file or directory[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessBuilder.start(ProcessBuilder.java:1143)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessBuilder.start(ProcessBuilder.java:1073)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at os.proc.proc$lzyINIT1$1(ProcessOps.scala:345)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at os.proc.os$proc$$_$proc$1(ProcessOps.scala:351)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at os.proc$$anon$2.run(ProcessOps.scala:335)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at com.oracle.svm.core.thread.PlatformThreads.threadStartRoutine(PlatformThreads.java:807)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at com.oracle.svm.core.posix.thread.PosixPlatformThreads.pthreadStartRoutine(PosixPlatformThreads.java:210)[0m
+2026.05.31 15:17:15 INFO  BSP server: Caused by: java.io.IOException: error=2, No such file or directory[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessImpl.forkAndExec(Native Method)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessImpl.<init>(ProcessImpl.java:314)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessImpl.start(ProcessImpl.java:244)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessBuilder.start(ProcessBuilder.java:1110)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	... 6 more[0m
+2026.05.31 15:17:15 INFO  BSP server: Error: java.io.IOException: Cannot run program "/Users/jf/Library/Caches/Coursier/arc/https/github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.2%252B10/OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.2_10.tar.gz/jdk-25.0.2+10/Contents/Home/bin/java" (in directory "/Users/jf/Projects/Bridge/alpha"): error=2, No such file or directory[0m
+2026.05.31 15:17:15 INFO  BSP server: For more details, please see '/Users/jf/Projects/Bridge/alpha/.scala-build/stacktraces/1780265835-6199686656305992564.log'[0m
+2026.05.31 15:17:15 INFO  BSP server: Exception in thread "subprocess-shutdown-hook" java.io.IOException: Cannot run program "/Users/jf/Library/Caches/Coursier/arc/https/github.com/adoptium/temurin25-binaries/releases/download/jdk-25.0.2%252B10/OpenJDK25U-jdk_aarch64_mac_hotspot_25.0.2_10.tar.gz/jdk-25.0.2+10/Contents/Home/bin/java" (in directory "/Users/jf/Projects/Bridge/alpha"): error=2, No such file or directory[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessBuilder.start(ProcessBuilder.java:1143)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessBuilder.start(ProcessBuilder.java:1073)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at os.proc.proc$lzyINIT1$1(ProcessOps.scala:345)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at os.proc.os$proc$$_$proc$1(ProcessOps.scala:351)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at os.proc$$anon$1.run(ProcessOps.scala:329)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at com.oracle.svm.core.thread.PlatformThreads.threadStartRoutine(PlatformThreads.java:807)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at com.oracle.svm.core.posix.thread.PosixPlatformThreads.pthreadStartRoutine(PosixPlatformThreads.java:210)[0m
+2026.05.31 15:17:15 INFO  BSP server: Caused by: java.io.IOException: error=2, No such file or directory[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessImpl.forkAndExec(Native Method)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessImpl.<init>(ProcessImpl.java:314)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessImpl.start(ProcessImpl.java:244)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	at java.base@17.0.9/java.lang.ProcessBuilder.start(ProcessBuilder.java:1110)[0m
+2026.05.31 15:17:15 INFO  BSP server: 	... 6 more[0m
+2026.05.31 15:17:39 INFO  no build target found for /Users/jf/Projects/Bridge/alpha/bridge/test/src/iarray.scala. Using presentation compiler with project's scala-library version: 3.3.7[0m
+2026.05.31 15:18:01 INFO  Shutting down server[0m
+2026.05.31 15:18:01 INFO  Memory monitor stopped[0m
+2026.05.31 15:18:01 INFO  shutting down Metals[0m
+2026.05.31 15:18:01 INFO  Exiting server[0m

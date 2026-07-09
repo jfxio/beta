@@ -9,13 +9,13 @@
 since=$1
 
 if [ -z "$since" ]; then
-    echo Missing time arg
+    echo Missing time arg (which should be negative, eg -5m)
     exit -1
 fi
 
 filename=files-`date "+%d-%H_%M"`.new.log
 date > $filename
-echo "New files since $since ago" >> $filename
+echo "New files since $since" >> $filename
 
 sudo find -s ~ -ctime $since \! \( -path '*/Firefox*' \
     -or -path '*/Code*' \
@@ -24,5 +24,6 @@ sudo find -s ~ -ctime $since \! \( -path '*/Firefox*' \
     -or -path '*/.dropbox*' \
     -or -path '*/ch.protonvpn*' \
     -or -path '*/group.com.apple*' \
+    -or -path '*/com.bitwarden*' \
     \) >> $filename
 

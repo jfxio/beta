@@ -1,0 +1,2 @@
+2026.05.31 15:17:11 INFO  tracing is disabled for protocol LSP, to enable tracing of incoming and outgoing JSON messages create an empty file at /Users/jf/Projects/Bridge/alpha/.metals/lsp.trace.json or /Users/jf/Library/Caches/org.scalameta.metals/lsp.trace.json[0m
+2026.05.31 15:17:12 INFO  logging to files /Users/jf/Projects/Bridge/alpha/.metals/metals.log[0m
